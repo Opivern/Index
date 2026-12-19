@@ -27,7 +27,7 @@ jobs:
               "ErrorFile", "MD5Verifier", "DummyFileGenerator", "FileOrganizer", "PathCopier",
               "EbookDataGetter", "PDFLongImage", "NeteaseMusicDownloader",
               "VideoDownloader", "ImageBinarizer", "KeyWeaver", "TokenGuardian",
-              "EduInsight", "Shijian", "CodeNameTranslator",
+              "EduInsight", "Shijian", "CodeNameTranslator", "RestartExplorerLite",
           }
           found = set(re.findall(r"https://github\.com/Opivern/([A-Za-z0-9_.-]+)", text))
           missing = expected - found

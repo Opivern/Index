@@ -55,6 +55,7 @@ Opivern 收录个人多年积累的小型工具与作品，并按领域持续整
 | 项目 | 简介 |
 |---|---|
 | [CodeNameTranslator](https://github.com/Opivern/CodeNameTranslator) | 代码变量名/函数名中英翻译与常见命名风格转换工具（本地 Web 界面） |
+| [RestartExplorerLite](https://github.com/Opivern/RestartExplorerLite) | 超轻量 Windows 资源管理器重启工具：一键结束异常 explorer.exe 并恢复桌面与任务栏（C11 + Win32） |
 
 ## 维护状态说明
 

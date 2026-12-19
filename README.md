@@ -1,57 +1,81 @@
-# 🚀 OpenPrepTools
-[![License](https://img.shields.io/github/license/Hellohistory/OpenPrepTools?style=flat-square)](./LICENSE_2)
-[![Python](https://img.shields.io/badge/Python-3.8+-blue?style=flat-square)](https://www.python.org/)
-[![Platform](https://img.shields.io/badge/Platform-Windows%207%2B-lightgrey?style=flat-square)](#)
-[![Stars](https://img.shields.io/github/stars/Hellohistory/OpenPrepTools?style=social)](https://github.com/Hellohistory/OpenPrepTools)
+# Opivern 项目索引
 
-**OpenPrepTools** 是一个集成多种实用工具的开源项目，专为数据预处理与文件管理设计，支持一键整理文件、校验哈希、图像转换、生成验证码等任务。**旨在为研究者、工程师与办公人员节省时间，提升效率。**
+> 面向中文用户的实用工具与开源作品集。一项目一仓库，按领域分类，中文文档优先。
 
-> ⚠️ 由于工具数量日益增多，已停止通过 GitHub 和 Gitee 上传编译版本，改由云盘统一管理。如需最新版本，请自行编译或下载云盘文件。
+Opivern 收录个人多年积累的小型工具与作品，并按领域持续整理、更新。本仓库（原 `OpenPrepTools`）不再存放工具源码，而是作为 **Opivern 全部项目的索引入口**。
+
+## 项目导航
+
+### 文件与数据
+
+| 项目 | 简介 |
+|---|---|
+| [ErrorFile](https://github.com/Opivern/ErrorFile) | 多格式损坏/无效文件检测 Python 库，已发布至 PyPI，支持按格式插件扩展 |
+| [MD5Verifier](https://github.com/Opivern/MD5Verifier) | 基于 Tkinter 的文件 MD5 生成与完整性校验工具 |
+| [DummyFileGenerator](https://github.com/Opivern/DummyFileGenerator) | 批量生成测试、演示用占位文件（伪文件）的命令行工具 |
+| [FileOrganizer](https://github.com/Opivern/FileOrganizer) | 命令行文件整理工具：批量移动、重命名、备份与分配文件 |
+
+### 图书与阅读
+
+| 项目 | 简介 |
+|---|---|
+| [EbookDataGetter](https://github.com/Opivern/EbookDataGetter) | 按 ISBN 查询图书元信息，并检索、整理图书书签 |
+| [PDFLongImage](https://github.com/Opivern/PDFLongImage) | 将多页 PDF 批量拼接、导出为高分辨率长图 |
+
+### 图像与音视频
+
+| 项目 | 简介 |
+|---|---|
+| [NeteaseMusicDownloader](https://github.com/Opivern/NeteaseMusicDownloader) | 网易云音乐单曲下载器（需提供 `MUSIC_U` Cookie，仅支持单曲） |
+| [VideoDownloader](https://github.com/Opivern/VideoDownloader) | 多平台视频下载器的界面源码存档（核心解析模块未公开，暂不可直接运行） |
+| [ImageBinarizer](https://github.com/Opivern/ImageBinarizer) | 使用 Sauvola 算法把 PDF 文档图像转换为黑白二值图的核心模块（附命令行入口） |
+
+### 安全与密码
+
+| 项目 | 简介 |
+|---|---|
+| [KeyWeaver](https://github.com/Opivern/KeyWeaver) | 一次性密码生成与强度检测桌面工具，支持本地 API，完全离线 |
+| [TokenGuardian](https://github.com/Opivern/TokenGuardian) | Windows 离线 2FA 验证器，支持 TOTP/HOTP 与本地加密存储 |
+
+### 学习与教育
+
+| 项目 | 简介 |
+|---|---|
+| [EduInsight（易见知学）](https://github.com/Opivern/EduInsight) | 深度考试分析与洞察系统：Go 后端 + Vue 3 前端，生成群体与个性化教学分析报告 |
+
+### 历史与人文
+
+| 项目 | 简介 |
+|---|---|
+| [Shijian（史鉴）](https://github.com/Opivern/Shijian) | 中华甲子历史年表：查询公元前 841 年至 1911 年的干支、朝代、帝王与年号信息 |
+
+### 开发与效率
+
+| 项目 | 简介 |
+|---|---|
+| [CodeNameTranslator](https://github.com/Opivern/CodeNameTranslator) | 代码变量名/函数名中英翻译与常见命名风格转换工具（本地 Web 界面） |
+
+## 维护状态说明
+
+- **持续维护 / 可用**：代码与文档已整理，可正常获取或构建使用。
+- **随缘维护**：依赖第三方站点或非公开接口（如 `EbookDataGetter`、`NeteaseMusicDownloader`），可能随外部变化失效，仅做必要修复。
+- **源码存档**：只保留已公开的源码（如 `VideoDownloader` 仅含界面层），核心能力未公开时无法直接运行。
+
+> 部分桌面工具保留了 Windows 7 兼容构建（见各仓库的 README 与发布工作流）；多数工具面向 Windows，部分支持跨平台。
+
+## 关于原 OpenPrepTools 工具合集
+
+- 原 `OpenPrepTools` 仓库已改名为 `Index`（即本仓库），旧地址 <https://github.com/Opivern/OpenPrepTools> 会自动重定向到此处。
+- 原合集中的工具正在陆续拆分独立成仓；已拆分的工具见上方导航。
+- 旧版代码、历史提交、旧标签与 Releases 仍保留在本仓库的 Git 历史中，可通过标签 `archive/prep-tools-final` 查阅转为索引之前的完整合集状态。
+
+## 项目约定
+
+- 一个项目一个仓库，仓库名采用英文 PascalCase；中文名称与说明优先。
+- 发布标签遵循语义化版本 `v主版本.次版本.修订号`，如 `v1.2.0`。
+- 新仓库默认提供中文 README、许可证、基础代码检查工作流。
+- 各项目许可证可能不同（MIT / Apache-2.0 / GPL-3.0 等），以对应仓库内的 `LICENSE` 为准。
 
 ---
 
-## 📦 工具列表
-
-| 编号  | 工具名称              | 功能简介                          | 源码地址 | 使用说明 | 下载链接 |
-|------|--------------------|-------------------------------|--------|--------|--------|
-| 0001 | 文件夹综合整理工具       | 支持文件归类、移动、备份等操作           | [源码](File/文件夹综合整理工具.py) | [说明](ExplanationDocument/文件夹综合整理工具.md) | [下载](https://xmy521.lanzouy.com/i9QAt2uphqzg) |
-| 0002 | MD5 校验器           | 快速生成/校验文件 MD5 值              | [源码](Other/md5校验_GUI.py) | [说明](ExplanationDocument/MD5校验器.md) | [下载](https://xmy521.lanzouy.com/iaAgZ1o4m1oh) |
-| 0003 | 伪文件生成器           | 生成指定大小伪文件，用于测试传输或功能       | [源码](File/生成伪文件.py) | [说明](ExplanationDocument/生成伪文件.md) | [下载](https://xmy521.lanzouy.com/iaJsB2uphqkb) |
-| 0004 | 一次性密码生成器        | 生成高强度密码，含强度评估功能           | [源码](Other/Safe_Code) | [说明](ExplanationDocument/一次性密码生成.md) | [下载 密码: gg9a](https://xmy521.lanzouy.com/b0j0jv39c) |
-| 0005 | PDF 转长图工具         | 将 PDF 转换为高分辨率长图             | [源码](Graph/PDF2Longimg.py) | [说明](ExplanationDocument/PDF转长图.md) | [下载 密码: 8erg](https://xmy521.lanzouy.com/b0j0jtrxi) |
-| 0006 | 灰度转黑白图工具        | 将灰度图像二值化处理为黑白图像          | [源码](Graph/Convert2BlackWhite) | [说明](ExplanationDocument/灰度图片转黑白图片.md) | [下载 密码: 50yx](https://xmy521.lanzouy.com/b0j0jtsij) |
-| 0007 | 变量函数名翻译工具       | 快速翻译代码中的变量/函数名为规范命名       | [源码](Other/CodeTranslation) | [说明](ExplanationDocument/代码变量函数名翻译工具.md) | [下载](https://xmy521.lanzouy.com/iKP4H2uphqcd) |
-| 0008 | 网易云单曲下载器        | 支持下载网易云音乐的指定单曲            | [源码](https://github.com/Hellohistory/163_music_download) | [说明](https://github.com/Hellohistory/163_music_download) | [下载](https://github.com/Hellohistory/163_music_download/releases) |
-| 0009 | 万能视频下载器         | 支持多平台视频批量下载（含解析）         | [源码](Downloader/UniversalVideoDownloader) | [说明](ExplanationDocument/万能视频下载器.md) | [下载 密码: amor](https://xmy521.lanzouy.com/b0j0jv3be) |
-| 0010 | 离线 2FA 验证工具       | 支持离线生成 TOTP/HOTP 验证码         | [源码](Other/2FA_Tool) | [说明](ExplanationDocument/离线2FA验证工具.md) | [下载 密码: bqju](https://xmy521.lanzouy.com/b0j0jtqze) |
-| 0011 | 中华甲子历史年表        | 查询并可视化中华上下五千年纪年系统        | [源码](HistoryChronology) | [说明](ExplanationDocument/中华甲子历史年表.md) | [下载 密码: 9jyo](https://xmy521.lanzouy.com/b0j0jtqsh) |
-
----
-
-## 🚀 快速开始
-
-### 📥 下载使用
-
-- 可前往对应的 “下载链接” 直接获取打包版本
-- 如需使用源码，请确保本地环境已安装对应环境
-
----
-
-## 📜 授权协议
-
-本项目采用 **MIT License** 开源。
-若使用了涉及 GUI 的 Qt 相关组件，请注意遵循 `GPL` 与 `LGPL` 的协议要求。
-
----
-
-## 📬 联系与贡献
-
-欢迎你参与贡献：
-
-* 提交 Issue 或 Pull Request
-* Star ⭐ 支持项目继续更新
-* 分享给更多人使用！
-
----
-
-> © 2025 \[Hellohistory] | GitHub / Gitee 双同步发布
+© Opivern · 作者：Hellohistory

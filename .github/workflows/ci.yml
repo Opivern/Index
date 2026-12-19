@@ -1,0 +1,38 @@
+name: 索引检查
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-index:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 检查索引条目完整性
+        run: |
+          python - <<'PY'
+          import pathlib
+          import re
+
+          text = pathlib.Path("README.md").read_text(encoding="utf-8")
+          expected = {
+              "ErrorFile", "MD5Verifier", "DummyFileGenerator", "FileOrganizer",
+              "EbookDataGetter", "PDFLongImage", "NeteaseMusicDownloader",
+              "VideoDownloader", "ImageBinarizer", "KeyWeaver", "TokenGuardian",
+              "EduInsight", "Shijian", "CodeNameTranslator",
+          }
+          found = set(re.findall(r"https://github\.com/Opivern/([A-Za-z0-9_.-]+)", text))
+          missing = expected - found
+          assert not missing, f"索引缺少项目链接: {sorted(missing)}"
+          for path in ("README.md", "LICENSE"):
+              assert pathlib.Path(path).exists(), f"缺少文件: {path}"
+          print(f"索引检查通过，共覆盖 {len(expected)} 个项目")
+          PY

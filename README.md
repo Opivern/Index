@@ -14,6 +14,7 @@ Opivern 收录个人多年积累的小型工具与作品，并按领域持续整
 | [MD5Verifier](https://github.com/Opivern/MD5Verifier) | 基于 Tkinter 的文件 MD5 生成与完整性校验工具 |
 | [DummyFileGenerator](https://github.com/Opivern/DummyFileGenerator) | 批量生成测试、演示用占位文件（伪文件）的命令行工具 |
 | [FileOrganizer](https://github.com/Opivern/FileOrganizer) | 命令行文件整理工具：批量移动、重命名、备份与分配文件 |
+| [PathCopier](https://github.com/Opivern/PathCopier) | 超轻量 Windows 资源管理器右键菜单工具：一键复制文件名或完整路径（C11 + Win32，单文件 6～7 KiB） |
 
 ### 图书与阅读
 

@@ -24,7 +24,7 @@ jobs:
 
           text = pathlib.Path("README.md").read_text(encoding="utf-8")
           expected = {
-              "ErrorFile", "MD5Verifier", "DummyFileGenerator", "FileOrganizer",
+              "ErrorFile", "MD5Verifier", "DummyFileGenerator", "FileOrganizer", "PathCopier",
               "EbookDataGetter", "PDFLongImage", "NeteaseMusicDownloader",
               "VideoDownloader", "ImageBinarizer", "KeyWeaver", "TokenGuardian",
               "EduInsight", "Shijian", "CodeNameTranslator",
